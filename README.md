@@ -1,7 +1,6 @@
 # ShiftTrack
 
 **Submitted by:** Stacy Dorce
-**Z Number:** Z23561583
 
 ## Table of Contents
 
