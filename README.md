@@ -114,7 +114,8 @@ The wireframes illustrate the five primary screens of the ShiftTrack application
 
 ### [BONUS] Digital Wireframes & Mockups
 
-Digital wireframes may be added during the development process.
+<img width="970" height="1235" alt="wireframes png" src="https://github.com/user-attachments/assets/662952b8-ceaf-4a41-b909-55318b10c14e" />
+
 
 ### [BONUS] Interactive Prototype
 
